@@ -1,0 +1,40 @@
+{
+  "name": "@client/apps",
+  "version": "1.0.0",
+  "description": "Multi-project client platform",
+  "private": true,
+  "workspaces": [
+    "services",
+    "jobs",
+    "shared",
+    "main"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces",
+    "build": "npm run build --workspaces",
+    "dev:services": "npm run dev --workspace=services",
+    "dev:jobs": "npm run dev --workspace=jobs",
+    "dev:main": "npm run dev --workspace=main",
+    "build:services": "npm run build --workspace=services",
+    "build:jobs": "npm run build --workspace=jobs",
+    "build:main": "npm run build --workspace=main"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.8.1",
+    "framer-motion": "^10.16.4",
+    "lucide-react": "^0.263.1",
+    "@supabase/supabase-js": "^2.38.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.15",
+    "@types/react-dom": "^18.2.7",
+    "@vitejs/plugin-react": "^4.0.3",
+    "typescript": "^5.0.2",
+    "vite": "^4.4.5",
+    "tailwindcss": "^3.3.0",
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.24"
+  }
+}
